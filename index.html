@@ -483,6 +483,44 @@
     .logo-home2 img{ max-height: 46px; }
   }
 
+    /* ---------- LOGO (matches business card) ---------- */
+  .logo{ align-items: center; gap: 10px; }
+  .logo-lotus{ width: 34px; height: auto; color: var(--gold); flex-shrink: 0; }
+  .logo .mark, .logo .sub{
+    font-family: 'Cormorant Garamond', 'Fraunces', serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+    letter-spacing: 0.1em;
+  }
+  .logo .mark{ margin-right: 0.12em; }
+  .hero-lockup{ display: flex; flex-direction: column; align-items: center; margin-bottom: 30px; }
+  .hero-brand{
+    font-family: 'Cormorant Garamond', 'Fraunces', serif;
+    font-weight: 600;
+    font-size: clamp(1.7rem, 7.4vw, 3.5rem);
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+    margin-bottom: 0;
+  }
+  .lockup-divider{ display: flex; align-items: center; justify-content: center; gap: 18px; width: min(560px, 92%); margin: 12px 0 12px; }
+  .lockup-divider span{ flex: 1; height: 1px; background: linear-gradient(90deg, rgba(185,141,76,0), var(--gold)); }
+  .lockup-divider span:last-child{ background: linear-gradient(90deg, var(--gold), rgba(185,141,76,0)); }
+  .lockup-lotus{ width: 62px; height: auto; color: var(--gold); flex-shrink: 0; }
+  .lockup-sub{
+    font-family: 'Cormorant Garamond', 'Fraunces', serif;
+    font-weight: 600;
+    font-size: clamp(0.9rem, 3.4vw, 1.3rem);
+    letter-spacing: 0.3em;
+    color: var(--brown-teak);
+    margin-right: -0.3em;
+  }
+  @media (max-width: 600px){
+    .logo-lotus{ width: 26px; }
+    .logo .mark, .logo .sub{ font-size: 1.1rem; letter-spacing: 0.06em; }
+    .lockup-lotus{ width: 48px; }
+    .lockup-divider{ gap: 12px; }
+  }
+
   /* ---------- ABOUT ---------- */
   .about{
     background: var(--purple-deep);
@@ -727,10 +765,16 @@
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
 <body>
+
+<!-- LOGO LOTUS (drawn once, reused) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="tlc-lotus" viewBox="0 0 130.8 78.5"><path fill="currentColor" fill-rule="evenodd" d="M111.25 20.17 L108.46 20.46 Q105.67 20.75 101.08 22.00 L101.08 22.00 Q96.50 23.25 93.79 24.54 L93.79 24.54 Q91.08 25.83 89.17 27.25 L89.17 27.25 Q87.25 28.67 87.12 29.58 L87.12 29.58 Q87.00 30.50 87.21 30.79 L87.21 30.79 Q87.42 31.08 87.88 31.12 L87.88 31.12 Q88.33 31.17 90.33 30.04 L90.33 30.04 Q92.33 28.92 95.12 27.92 L95.12 27.92 Q97.92 26.92 100.83 26.29 L100.83 26.29 Q103.75 25.67 104.42 25.71 L104.42 25.71 Q105.08 25.75 105.46 26.17 L105.46 26.17 Q105.83 26.58 104.50 32.71 L104.50 32.71 Q103.17 38.83 100.71 44.17 L100.71 44.17 Q98.25 49.50 94.04 54.79 L94.04 54.79 Q89.83 60.08 87.46 62.38 L87.46 62.38 Q85.08 64.67 81.42 67.21 L81.42 67.21 Q77.75 69.75 77.62 70.21 L77.50 70.67 L78.92 70.50 Q80.33 70.33 82.29 69.58 L82.29 69.58 Q84.25 68.83 88.29 66.38 L88.29 66.38 Q92.33 63.92 95.54 61.00 L95.54 61.00 Q98.75 58.08 101.29 54.50 L101.29 54.50 Q103.83 50.92 104.42 50.50 L104.42 50.50 Q105.00 50.08 109.42 49.25 L109.42 49.25 Q113.83 48.42 116.38 48.46 L116.38 48.46 Q118.92 48.50 120.58 48.83 L120.58 48.83 Q122.25 49.17 122.58 49.79 L122.58 49.79 Q122.92 50.42 121.29 53.00 L121.29 53.00 Q119.67 55.58 117.54 58.42 L117.54 58.42 Q115.42 61.25 113.17 63.50 L113.17 63.50 Q110.92 65.75 108.42 67.54 L108.42 67.54 Q105.92 69.33 103.50 70.58 L103.50 70.58 Q101.08 71.83 98.96 72.58 L98.96 72.58 Q96.83 73.33 93.29 74.04 L93.29 74.04 Q89.75 74.75 86.00 74.83 L86.00 74.83 Q82.25 74.92 78.08 74.42 L73.92 73.92 L74.08 74.46 Q74.25 75.00 76.96 76.12 L76.96 76.12 Q79.67 77.25 82.75 77.88 L82.75 77.88 Q85.83 78.50 89.83 78.42 L89.83 78.42 Q93.83 78.33 97.33 77.54 L97.33 77.54 Q100.83 76.75 104.42 75.17 L104.42 75.17 Q108.00 73.58 110.25 72.12 L110.25 72.12 Q112.50 70.67 115.08 68.42 L115.08 68.42 Q117.67 66.17 120.12 63.21 L120.12 63.21 Q122.58 60.25 126.50 54.08 L126.50 54.08 Q130.42 47.92 130.58 47.17 L130.58 47.17 Q130.75 46.42 130.21 46.08 L130.21 46.08 Q129.67 45.75 125.33 45.12 L125.33 45.12 Q121.00 44.50 117.50 44.62 L117.50 44.62 Q114.00 44.75 111.04 45.46 L111.04 45.46 Q108.08 46.17 107.42 45.96 L106.75 45.75 L108.75 37.42 Q110.75 29.08 111.25 25.46 L111.25 25.46 Q111.75 21.83 111.50 21.00 L111.50 21.00 Q111.25 20.17 108.46 20.46Z M19.25 20.25 L19.08 20.96 Q18.92 21.67 19.67 26.67 L19.67 26.67 Q20.42 31.67 22.29 38.67 L24.17 45.67 L23.62 45.92 Q23.08 46.17 19.71 45.42 L19.71 45.42 Q16.33 44.67 13.08 44.58 L13.08 44.58 Q9.83 44.50 5.04 45.29 L0.25 46.08 L0.25 46.88 Q0.25 47.67 3.46 52.71 L3.46 52.71 Q6.67 57.75 9.17 61.08 L9.17 61.08 Q11.67 64.42 14.42 67.08 L14.42 67.08 Q17.17 69.75 19.96 71.62 L19.96 71.62 Q22.75 73.50 25.83 74.92 L25.83 74.92 Q28.92 76.33 32.88 77.33 L32.88 77.33 Q36.83 78.33 39.79 78.42 L39.79 78.42 Q42.75 78.50 47.08 77.75 L47.08 77.75 Q51.42 77.00 53.96 75.83 L56.50 74.67 L56.29 74.25 Q56.08 73.83 52.54 74.38 L52.54 74.38 Q49.00 74.92 43.96 74.71 L43.96 74.71 Q38.92 74.50 33.96 73.04 L33.96 73.04 Q29.00 71.58 27.08 70.58 L27.08 70.58 Q25.17 69.58 22.75 67.88 L22.75 67.88 Q20.33 66.17 16.46 61.88 L16.46 61.88 Q12.58 57.58 10.29 54.00 L10.29 54.00 Q8.00 50.42 8.21 49.79 L8.21 49.79 Q8.42 49.17 12.71 48.79 L12.71 48.79 Q17.00 48.42 21.33 49.21 L21.33 49.21 Q25.67 50.00 26.38 50.54 L26.38 50.54 Q27.08 51.08 29.67 54.67 L29.67 54.67 Q32.25 58.25 36.08 61.71 L36.08 61.71 Q39.92 65.17 43.54 67.17 L43.54 67.17 Q47.17 69.17 48.92 69.79 L48.92 69.79 Q50.67 70.42 52.00 70.58 L53.33 70.75 L53.12 70.21 Q52.92 69.67 49.46 67.29 L49.46 67.29 Q46.00 64.92 41.62 60.54 L41.62 60.54 Q37.25 56.17 35.42 53.67 L35.42 53.67 Q33.58 51.17 31.04 46.38 L31.04 46.38 Q28.50 41.58 27.54 38.46 L27.54 38.46 Q26.58 35.33 25.75 31.04 L25.75 31.04 Q24.92 26.75 25.21 26.29 L25.21 26.29 Q25.50 25.83 26.08 25.75 L26.08 25.75 Q26.67 25.67 29.46 26.25 L29.46 26.25 Q32.25 26.83 34.88 27.71 L34.88 27.71 Q37.50 28.58 39.96 29.88 L39.96 29.88 Q42.42 31.17 43.04 30.92 L43.04 30.92 Q43.67 30.67 43.50 29.62 L43.50 29.62 Q43.33 28.58 41.46 27.17 L41.46 27.17 Q39.58 25.75 37.58 24.75 L37.58 24.75 Q35.58 23.75 29.96 22.21 L29.96 22.21 Q24.33 20.67 21.79 20.46 L19.25 20.25Z M65.75 0.00 L64.88 0.33 Q64.00 0.67 62.04 2.71 L62.04 2.71 Q60.08 4.75 56.00 10.29 L56.00 10.29 Q51.92 15.83 50.08 19.75 L50.08 19.75 Q48.25 23.67 47.12 29.21 L47.12 29.21 Q46.00 34.75 46.29 39.50 L46.29 39.50 Q46.58 44.25 48.21 49.62 L48.21 49.62 Q49.83 55.00 51.67 58.38 L51.67 58.38 Q53.50 61.75 56.75 65.46 L56.75 65.46 Q60.00 69.17 60.33 69.17 L60.67 69.17 L60.67 68.83 Q60.67 68.50 58.42 64.67 L58.42 64.67 Q56.17 60.83 54.54 56.29 L54.54 56.29 Q52.92 51.75 52.29 48.21 L52.29 48.21 Q51.67 44.67 51.58 40.75 L51.58 40.75 Q51.50 36.83 52.08 33.29 L52.08 33.29 Q52.67 29.75 53.71 26.46 L53.71 26.46 Q54.75 23.17 57.08 19.12 L57.08 19.12 Q59.42 15.08 62.04 11.96 L62.04 11.96 Q64.67 8.83 65.12 8.75 L65.12 8.75 Q65.58 8.67 66.12 9.08 L66.12 9.08 Q66.67 9.50 69.08 12.54 L69.08 12.54 Q71.50 15.58 72.75 17.67 L72.75 17.67 Q74.00 19.75 75.58 23.29 L75.58 23.29 Q77.17 26.83 78.17 31.42 L78.17 31.42 Q79.17 36.00 79.12 40.33 L79.12 40.33 Q79.08 44.67 78.00 49.54 L78.00 49.54 Q76.92 54.42 75.67 57.58 L75.67 57.58 Q74.42 60.75 72.21 64.92 L70.00 69.08 L70.42 69.04 Q70.83 69.00 72.83 66.96 L72.83 66.96 Q74.83 64.92 77.50 60.75 L77.50 60.75 Q80.17 56.58 81.62 52.88 L81.62 52.88 Q83.08 49.17 83.88 45.04 L83.88 45.04 Q84.67 40.92 84.50 36.08 L84.50 36.08 Q84.33 31.25 82.88 26.17 L82.88 26.17 Q81.42 21.08 78.50 16.17 L78.50 16.17 Q75.58 11.25 70.67 5.62 L70.67 5.62 Q65.75 0.00 64.88 0.33Z"/></symbol>
+</svg>
 
 <div class="site-top">
   <!-- NEW OWNERSHIP BANNER — delete this entire div when no longer needed -->
@@ -738,7 +782,8 @@
 
   <header>
     <div class="nav-wrap">
-      <a href="#top" class="logo">
+      <a href="#top" class="logo" aria-label="TLC ACCUPRESSURE home">
+      <svg class="logo-lotus" viewBox="0 0 130.8 78.5" aria-hidden="true"><use href="#tlc-lotus"/></svg>
         <span class="mark">TLC</span>
         <span class="sub">ACCUPRESSURE</span>
       </a>
@@ -761,7 +806,15 @@
   <section class="hero">
     <div class="container hero-grid">
       <p class="eyebrow">Woodland, California</p>
-      <p class="hero-brand"><span class="b1">TLC</span> <span class="b2">Accupressure</span></p>
+      <div class="hero-lockup">
+        <p class="hero-brand">TLC ACCUPRESSURE</p>
+        <div class="lockup-divider" aria-hidden="true">
+          <span></span>
+          <svg class="lockup-lotus" viewBox="0 0 130.8 78.5"><use href="#tlc-lotus"/></svg>
+          <span></span>
+        </div>
+        <p class="lockup-sub">THERAPEUTIC MASSAGES</p>
+      </div>
       <h1>Therapeutic massage rooted in <em>tradition</em>, tailored to you.</h1>
       <p class="lede">Thai, Swedish, deep tissue and combination bodywork from a licensed therapist with over 10 years of experience. Every session is planned around how your body actually feels that day.</p>
       <div class="hero-ctas">
